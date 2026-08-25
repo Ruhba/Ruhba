@@ -1,6 +1,6 @@
 # Hi, I'm Ruhba 👋
 
-### B.Tech Computer Science & Engineering Student | Cybersecurity Enthusiast
+### B.Tech CSE (Cybersecurity) Student | Cybersecurity Enthusiast
 
 I'm a Computer Science Engineering student specializing in **Cybersecurity**, interested in building secure and practical technology solutions.
 
@@ -40,7 +40,7 @@ KMCT Institute of Emerging Technology and Management
 
 ### 🤝 Connect With Me
 
-**LinkedIn:** Ruhba P
+**LinkedIn:**[ Ruhba P](https://www.linkedin.com/in/ruhba-p/)
 
 
 <!--
